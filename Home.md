@@ -1,7 +1,5 @@
-Welcome to the windows-transformer wiki!
-
-This script transforms Windows to be more like the majority of Linux distros.
-
+Welcome to the windows-transformer wiki!  
+This script transforms Windows to be more like the majority of Linux distros.  
 This is intended to be ran in Windows 7, 8, 8.1, or 10, as Administrator.
 
 ## Here are some important pages:
