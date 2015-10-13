@@ -1,4 +1,5 @@
 This is the main batch file. Run this.
+This is intended to be ran in Windows 7, 8, 8.1, or 10, as Administrator.
 
 ## The file in detail, in order:  
 1. `@echo off`  
