@@ -1,7 +1,7 @@
 This is the main batch file. Run this.  
 This is intended to be ran in Windows 7, 8, 8.1, or 10, as Administrator.
 
-## The file in detail, in order:  
+## The file in detail, in order(excluding comments):  
 1. `@echo off`  
 This is run to ensure that the command doesn't show up/get echoed into the command prompt.  
 2. `cls`  
@@ -22,3 +22,5 @@ This is run to assure the user that he can stop if he doesn't want to continue.
 This is run to let the user know that this script can be exited out of.  
 10. `pause`  
 This is run to let the user stop or continue.  
+11. `@powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin`  
+This is run to install Chocolatey.  
