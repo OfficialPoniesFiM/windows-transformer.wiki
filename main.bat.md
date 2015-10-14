@@ -24,3 +24,17 @@ This is run to let the user know that this script can be exited out of.
 This is run to let the user stop or continue.  
 11. `@powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin`  
 This is run to install Chocolatey.  
+12. `choco install chocolateygui`  
+This is run to have an easy package installer/updater/manager.  
+13. `choco install sudo`  
+This is run to add sudo, so administrative tasks don't need to be run from an administrative shell.  
+14. `choco install wget`  
+This is run to have a command prompt downloader.  
+15. `choco install win-xkill`  
+This is run to be able to kill off a window with a command and click.  
+16. `choco install notepadplusplus.install`  
+This is run to have a decent graphical text editor.  
+17. `choco install nano`  
+This is run to have a familiar command prompt text editor.  
+18. `choco install vim`  
+This is run to have another familiar command prompt text editor.
