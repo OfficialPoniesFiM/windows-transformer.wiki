@@ -37,4 +37,20 @@ This is run to have a decent graphical text editor.
 17. `choco install nano`  
 This is run to have a familiar command prompt text editor.  
 18. `choco install vim`  
-This is run to have another familiar command prompt text editor.
+This is run to have another familiar command prompt text editor.  
+19. `choco install 7zip.install`  
+This is run to have a dedicated archive manager.  
+20. `choco install vlc`  
+This is run to have an alternative media player.  
+21. `choco install 7zip.commandline`  
+This is run to have a command prompt archive manager.  
+22. `choco install libreoffice`  
+This is run to have a familiar office suite.  
+23. `choco install python`  
+This is run to be able to run a familiar scripting/programming language.
+24. `choco install putty`  
+This is run to have an SSH client.  
+25. `choco install cygwin`  
+This is run to have a suite of tools providing a Linux look and feel.  
+26. `choco install cyg-get`  
+This is run to be able to get cygwin packages and their dependencies.
