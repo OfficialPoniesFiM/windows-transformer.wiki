@@ -26,31 +26,31 @@ This is run to let the user stop or continue.
 This is run to install Chocolatey.  
 12. `choco install chocolateygui -y`  
 This is run to have an easy package installer/updater/manager.  
-13. `choco install sudo`  
+13. `choco install sudo -y`  
 This is run to add sudo, so administrative tasks don't need to be run from an administrative shell.  
-14. `choco install wget`  
+14. `choco install wget -y`  
 This is run to have a command prompt downloader.  
-15. `choco install win-xkill`  
+15. `choco install win-xkill -y`  
 This is run to be able to kill off a window with a command and click.  
-16. `choco install notepadplusplus.install`  
+16. `choco install notepadplusplus.install -y`  
 This is run to have a decent graphical text editor.  
-17. `choco install nano`  
+17. `choco install nano -y`  
 This is run to have a familiar command prompt text editor.  
-18. `choco install vim`  
+18. `choco install vim -y`  
 This is run to have another familiar command prompt text editor.  
-19. `choco install 7zip.install`  
+19. `choco install 7zip.install -y`  
 This is run to have a dedicated archive manager.  
-20. `choco install vlc`  
+20. `choco install vlc -y`  
 This is run to have an alternative media player.  
-21. `choco install 7zip.commandline`  
+21. `choco install 7zip.commandline -y`  
 This is run to have a command prompt archive manager.  
-22. `choco install libreoffice`  
+22. `choco install libreoffice -y`  
 This is run to have a familiar office suite.  
-23. `choco install python`  
+23. `choco install python -y`  
 This is run to be able to run a familiar scripting/programming language.
-24. `choco install putty`  
+24. `choco install putty -y`  
 This is run to have an SSH client.  
-25. `choco install cygwin`  
+25. `choco install cygwin -y`  
 This is run to have a suite of tools providing a Linux look and feel.  
-26. `choco install cyg-get`  
+26. `choco install cyg-get -y`  
 This is run to be able to get cygwin packages and their dependencies.
