@@ -9,5 +9,8 @@ This is used to install a package. You can also install multiple packages if you
 This is used to uninstall a package. You can also uninstall multiple packages if you put all of their names separated by spaces in the `<package>` area.  
 * `cup <package>` or `choco upgrade <package>`  
 This is used to update a package. You can also update every package available by using `all` in the `<package>` area.  
-* `choco list`  
-This gives you a list of the packages available on Chocolatey. The list of packages is **massive**.
+* `choco list <term>`  
+This gives you a list of the packages available that involves the term on Chocolatey. Just typing `choco list` will spew out a lot of names as the list of packages is **massive**.  
+* `choco -help`  
+This gives you commands, switches, and other information about using Chocolatey.  
+* `choco `
