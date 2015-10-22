@@ -7,5 +7,5 @@ It is a command prompt/Powershell tool, but there is a GUI, that this script ins
 This is used to install a package. You can also install multiple packages if you put all of their names separated by spaces in the `<package>` area.  
 * `choco uninstall <package>`  
 This is used to uninstall a package. You can also uninstall multiple packages if you put all of their names separated by spaces in the `<package>` area.  
-* `cup <package>`  
+* `cup <package>` or `choco upgrade <package>`  
 This is used to update a package. You can also update every package available by using `all` in the `<package>` area.
